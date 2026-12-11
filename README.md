@@ -7,7 +7,11 @@ npm install
 npm run docs:dev
 ```
 
-浏览器打开终端里打印的本地地址。生产构建：
+浏览器打开终端里打印的本地地址。推送到 `main` 后，GitHub Actions 会构建并发布到：
+
+https://zrayjay.github.io/ai-agent-python/
+
+生产构建：
 
 ```bash
 npm run docs:build

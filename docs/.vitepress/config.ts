@@ -96,6 +96,8 @@ export default defineConfig({
   description:
     '面向已掌握 Vue 3、TypeScript、NestJS 的工程师：20 周补齐 Python 与 AI Agent 工程能力，并对准中国大陆求职。',
   lang: 'zh-CN',
+  // 项目页地址是 /ai-agent-python/。本地预览保持根路径，Actions 构建时才加上仓库前缀。
+  base: process.env.GITHUB_ACTIONS ? '/ai-agent-python/' : '/',
   titleTemplate: ':title · AI Agent 全栈教程',
   cleanUrls: true,
   lastUpdated: false,
